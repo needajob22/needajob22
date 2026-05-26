@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm SongEun 👋
 
-<!--
-**needajob22/needajob22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electronic & Telecommunications Engineering Graduate**
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Languages:** Python, JavaScript/Node.js, SQL
+- **ML/AI:** TensorFlow, PyTorch, Pandas
+- **Tools:** Git, Linux, HFSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured Projects
+- Job Alert Telegram Bot (Node.js)
+- CNN/MLP Electromagnetic Noise Prediction Model
+- [더 추가...]
+
+### 📍 Location: Seoul | 🌍 18 years of international living
